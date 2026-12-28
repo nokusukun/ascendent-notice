@@ -1,4 +1,4 @@
-christmas = true
+christmas = false
 
 # Recording time per floor. Pausing the camcorder preserves the remaining charge.
 camcorder_battery_minutes = 10
