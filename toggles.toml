@@ -1,1 +1,32 @@
 christmas = true
+
+# Recording time per floor. Pausing the camcorder preserves the remaining charge.
+camcorder_battery_minutes = 10
+
+# Burning the paper battery divides the normal recording time by this value.
+# Use 1 or higher. With 10 minutes and a divisor of 2, the battery lasts 5 minutes.
+camcorder_battery_divisor = 2
+
+[notice]
+show = true
+text = '''
+NOTICE: WORK IN PROGRESS
+Please be advised: this VRChat world is still a work in progress. Things may be unfinished or broken.
+
+Parts of Apartment 14 may change without warning. Thank you for your understanding.
+-noku
+'''
+
+[tuning]
+BED1 = 0.15
+RADIO = 0.25
+TV = 0
+KIDS = 0.2
+DAWN = 0.1
+REVLOBBY = -15
+REVLIFT = -15
+REVHALLWAY = -15
+REVROOM = -14
+REVTILE = -14
+REVHALL = -10
+REVWAIT = -15
