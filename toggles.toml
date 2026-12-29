@@ -1,10 +1,6 @@
 christmas = false
 
-# Recording time per floor. Pausing the camcorder preserves the remaining charge.
 camcorder_battery_minutes = 10
-
-# Burning the paper battery divides the normal recording time by this value.
-# Use 1 or higher. With 10 minutes and a divisor of 2, the battery lasts 5 minutes.
 camcorder_battery_divisor = 2
 
 [notice]
